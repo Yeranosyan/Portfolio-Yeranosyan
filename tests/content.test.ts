@@ -38,7 +38,7 @@ describe("data sets are populated", () => {
     ["capabilities", capabilities.length, 3],
     ["team capabilities", teamCapabilities.length, 3],
     ["experiences", experiencesData.length, 5],
-    ["education", educationsData.length, 8],
+    ["education", educationsData.length, 9],
     ["impact metrics", impactMetrics.length, 4],
     ["projects", projectsData.length, 7],
     ["skill groups", skillGroups.length, 7],
@@ -109,12 +109,13 @@ describe("education", () => {
     expect([...stamps].sort((a, b) => b - a)).toEqual(stamps);
   });
 
-  it("leads with the BCIT technical writing program", () => {
+  it("leads with the BCIT business management program in progress", () => {
     const [first] = educationsData;
     expect(first.issuer).toBe("BCIT");
     expect(first.year).toBe(2026);
     expect(first.location).toBe("Vancouver, BC");
-    expect(first.title).toContain("Technical Writing");
+    expect(first.title).toContain("Business Management");
+    expect(first.date).toContain("Present");
   });
 
   it("has titles that actually contain their highlighted focus terms", () => {

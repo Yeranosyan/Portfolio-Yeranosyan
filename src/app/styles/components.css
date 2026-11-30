@@ -402,13 +402,13 @@
     @apply rounded-2xl;
   }
   .panel--plain {
-    @apply border border-hairline bg-panel;
+    @apply bg-panel;
   }
   .panel--raised {
     @apply border border-hairline bg-panel-raised shadow-sm;
   }
   .panel--slab {
-    @apply border border-white/8 bg-slab text-slab-ink;
+    @apply border border-white/8 bg-slab text-slab-ink dark:border-transparent;
   }
 
   .tag {
@@ -482,21 +482,21 @@
     @apply grid gap-10 sm:grid-cols-2 lg:grid-cols-4;
   }
   .site-footer__heading {
-    @apply mb-4 font-mono text-[0.65rem] tracking-[0.28em] text-ink-faint uppercase;
+    @apply mb-4 font-mono text-[0.65rem] tracking-widest text-ink-faint uppercase;
   }
   .site-footer__link {
     @apply text-sm text-ink-soft transition hover:text-ink;
   }
 
   .site-footer__coords {
-    @apply mt-1.5 font-mono text-[0.7rem] tracking-[0.18em] text-ink-muted tabular-nums;
+    @apply mt-1.5 font-mono text-[0.7rem] tracking-wider text-ink-muted tabular-nums;
   }
   .site-footer__legal {
     @apply mt-12 flex flex-col gap-2 border-t border-hairline pt-6 text-xs text-ink-muted sm:flex-row sm:justify-between;
   }
 
   .theme-toggle {
-    @apply flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-hairline text-ink-soft transition hover:text-ink;
+    @apply -mr-2.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-super-orange;
   }
 
   .hero {
@@ -507,6 +507,18 @@
   }
   .hero__intro {
     @apply mt-8 max-w-2xl text-lg leading-relaxed text-ink-soft lg:text-xl;
+  }
+  .hero__lead {
+    @apply xl:grid xl:grid-cols-12 xl:items-end xl:gap-10;
+  }
+  .hero__lead-title {
+    @apply xl:col-span-7;
+  }
+  .hero__lead-intro {
+    @apply xl:col-span-5;
+  }
+  .hero__lead-intro .hero__intro {
+    @apply text-base leading-snug text-pretty lg:text-lg xl:mt-0 xl:mb-1.5;
   }
   .hero__meta {
     @apply mt-10 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-muted;
@@ -525,7 +537,7 @@
     @apply col-span-2;
   }
   .capability__kicker {
-    @apply mt-4 font-mono text-[0.65rem] tracking-[0.28em] text-ink-faint uppercase;
+    @apply mt-4 font-mono text-[0.65rem] tracking-widest text-ink-faint uppercase;
   }
   .capability__title {
     @apply col-span-6 mt-6 text-2xl leading-snug font-light tracking-tight text-balance sm:text-3xl lg:mt-0;
@@ -543,7 +555,7 @@
     @apply mt-16 first:mt-0 lg:mt-24;
   }
   .capability-group__label {
-    @apply mb-5 font-mono text-[0.65rem] tracking-[0.28em] text-ink-muted uppercase;
+    @apply mb-5 font-mono text-[0.65rem] tracking-widest text-ink-muted uppercase;
   }
 
   .practice__statement {
@@ -569,7 +581,7 @@
     @apply flex flex-col justify-between gap-8 p-6 sm:p-8;
   }
   .metric__org {
-    @apply font-mono text-[0.65rem] tracking-[0.28em] text-ink-faint uppercase;
+    @apply font-mono text-[0.65rem] tracking-widest text-ink-faint uppercase;
   }
 
   .timeline__row {
@@ -579,7 +591,7 @@
     @apply col-span-3;
   }
   .timeline__period {
-    @apply mt-2 font-mono text-[0.65rem] tracking-[0.28em] text-ink-faint uppercase;
+    @apply mt-2 font-mono text-[0.65rem] tracking-widest text-ink-faint uppercase;
   }
   .timeline__role {
     @apply text-2xl leading-tight font-light tracking-tight sm:text-3xl;
@@ -665,7 +677,7 @@
   .folder__tab {
     @apply absolute block;
     background-color: var(--canvas);
-    background-image: var(--folder-tab-fill);
+    background-image: linear-gradient(var(--panel-tint), var(--panel-tint));
     top: calc(var(--folder-tab-h) * -1);
     left: var(--folder-tab-x);
     width: var(--folder-tab-w);
@@ -683,7 +695,7 @@
 
   .folder__sheet {
     @apply grid gap-8 p-6 sm:p-8 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:p-10;
-    @apply min-h-[44rem] sm:min-h-[40rem] lg:min-h-[32rem] xl:min-h-[26rem];
+    @apply min-h-[44rem] sm:min-h-[40rem] lg:min-h-[32rem] xl:min-h-[27.5rem];
     background-color: var(--canvas);
     background-image: var(--panel-gradient);
     border-radius: var(--folder-radius);
@@ -703,7 +715,7 @@
     @apply lg:col-start-1;
   }
   .folder__group {
-    @apply font-mono text-[0.65rem] tracking-[0.28em] text-ink-faint uppercase;
+    @apply font-mono text-[0.65rem] tracking-widest text-ink-faint uppercase;
   }
   .folder__title {
     @apply mt-5 text-2xl leading-snug font-light tracking-tight text-balance sm:text-3xl lg:text-4xl;
@@ -792,7 +804,7 @@
     @apply lg:col-start-3 lg:text-right;
   }
   .work__category {
-    @apply mt-3 font-mono text-[0.65rem] tracking-[0.28em] text-ink-faint uppercase;
+    @apply mt-3 font-mono text-[0.65rem] tracking-widest text-ink-faint uppercase;
   }
   .work__body {
     @apply relative col-start-2 row-start-2;
@@ -855,7 +867,6 @@
     @apply relative flex flex-col justify-between gap-12 p-8;
     transition:
       background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
-      border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
       transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .explore__card:hover,
@@ -863,7 +874,7 @@
     --ink: #ffffff;
     --ink-soft: rgba(255, 255, 255, 0.88);
     --ink-muted: rgba(255, 255, 255, 0.75);
-    @apply border-transparent bg-brand text-white;
+    @apply bg-brand text-white;
     transform: scale(1.025);
   }
   @media (prefers-reduced-motion: reduce) {
@@ -890,7 +901,7 @@
   }
 
   .field {
-    @apply w-full rounded-xl border border-hairline bg-panel-raised px-4 py-3 text-sm text-ink transition;
+    @apply w-full rounded-xl border border-hairline bg-panel-raised px-4 py-3 text-sm text-ink transition dark:border-transparent;
     @apply placeholder:text-ink-muted focus-visible:border-hairline-strong focus-visible:outline-none;
   }
   .field--area {

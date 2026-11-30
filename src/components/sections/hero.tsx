@@ -8,7 +8,7 @@ import Reveal from "@/components/motion/reveal";
 
 const FIGURES = [
   { value: "6+", label: "Years shipping production software" },
-  { value: "5", label: "Companies across four industries" },
+  { value: "5", label: "Companies across five industries" },
   { value: "$380B", label: "Annual volume on a platform I built for" },
   { value: "4", label: "Professional certifications" },
 ] as const;
@@ -21,24 +21,35 @@ export default function Hero() {
           <Eyebrow>Who I am</Eyebrow>
         </Reveal>
 
-        <Reveal motionKey="hero-title" delay={60}>
-          <h1 className="hero__title">
-            I build software
-            <br />
-            that removes
-            <br />
-            <span className="text-ink-faint">manual work.</span>
-          </h1>
-        </Reveal>
+        <div className="hero__lead">
+          <Reveal
+            motionKey="hero-title"
+            delay={60}
+            className="hero__lead-title"
+          >
+            <h1 className="hero__title">
+              I build software
+              <br />
+              that removes
+              <br />
+              <span className="text-ink-faint">manual work.</span>
+            </h1>
+          </Reveal>
 
-        <Reveal motionKey="hero-intro" delay={120}>
-          <p className="hero__intro">
-            I&apos;m {site.name}, a {site.role} with {site.yearsOfExperience}{" "}
-            years of experience. I design and ship full-stack web applications
-            for fintech, healthcare, industrial, and robotics teams — from the
-            interface people use every day down to the services behind it.
-          </p>
-        </Reveal>
+          <Reveal
+            motionKey="hero-intro"
+            delay={120}
+            className="hero__lead-intro"
+          >
+            <p className="hero__intro">
+              I&apos;m {site.name}, a {site.role} with {site.yearsOfExperience}{" "}
+              years of experience. I design and ship full-stack web applications
+              for fintech, healthcare, industrial, robotics, and food service
+              equipment teams — from the interface people use every day down to
+              the services behind it.
+            </p>
+          </Reveal>
+        </div>
 
         <Reveal motionKey="hero-meta" delay={180}>
           <ul className="hero__meta">
