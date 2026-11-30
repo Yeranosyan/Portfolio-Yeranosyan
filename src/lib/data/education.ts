@@ -1,5 +1,17 @@
 export const educationsData = [
   {
+    title: "Business Management Advanced Diploma",
+    issuer: "BCIT",
+    chartLabel: "BCIT",
+    institution: "British Columbia Institute of Technology",
+    location: "Vancouver, BC",
+    date: "Jan 2026 — Present",
+    year: 2026,
+    focus: ["Business Management"],
+    description:
+      "In progress, part-time. Core business functions for managers: accounting, economics, marketing, human resources, and operations, plus business law, data analytics, and the leadership and project skills behind strategic decisions.",
+  },
+  {
     title: "Technical Writing Program",
     issuer: "BCIT",
     chartLabel: "BCIT",

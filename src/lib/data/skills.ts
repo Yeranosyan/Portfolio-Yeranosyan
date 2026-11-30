@@ -38,6 +38,8 @@ export const skillGroups = [
       "OAuth2",
       "Auth0",
       "Microsoft Graph API",
+      "FortisPay",
+      "Revalize",
     ],
   },
   {

@@ -1,6 +1,6 @@
 export const experiencesData = [
   {
-    role: "Senior Software Developer",
+    role: "Senior Software Developer — Technical Lead",
     company: "The Wasserstrom Company",
     location: "Columbus, Ohio, USA (Remote)",
     period: "Dec 2025 — Present",
@@ -8,9 +8,11 @@ export const experiencesData = [
     summary:
       "Lead development of Clear Quote, a full-stack quoting application layered on top of the AutoQuote Revalize system for customers, account managers, and administrators.",
     highlights: [
-      "Replaced a 100-page PDF quoting workflow with an interactive web application, cutting manual effort and shortening quote turnaround.",
-      "Led discovery sessions and translated business requirements into technical specifications, acting as the primary technical contact with the AQ Revalize team.",
-      "Own environment configuration, OAuth2 authentication, Microsoft Graph API integration, and CI/CD pipelines on GitHub Actions and Vercel.",
+      "Led the project as technical lead: ran discovery sessions, translated business requirements into technical specifications, and acted as the primary technical contact with the AQ Revalize team.",
+      "Designed the full application architecture, frontend and backend.",
+      "Implemented the application's email system.",
+      "Integrated FortisPay payment methods for ACH and credit card accounts.",
+      "Set up environment configuration, OAuth2 authentication, Microsoft Graph API integration, and the deployment and CI/CD pipelines on GitHub Actions.",
     ],
     stack: [
       "React",
@@ -22,7 +24,8 @@ export const experiencesData = [
       "Tailwind CSS",
       "shadcn/ui",
       "GitHub Actions",
-      "Vercel",
+      "FortisPay",
+      "Revalize",
     ],
   },
   {
@@ -32,8 +35,9 @@ export const experiencesData = [
     period: "Dec 2024 — Nov 2025",
     year: "2024",
     summary:
-      "Built the Cardholder Support Portal for Uber UK and extended the Marqeta Dashboard, covering card issuing, transaction processing, cashback, and rewards on a platform handling $380B in annual volume.",
+      "Lead developer on the brand-new Cardholder Support Portal for Uber Pay in the UK, and extended the Marqeta Dashboard, covering card issuing, transaction processing, cashback, and rewards on a platform handling $380B in annual volume.",
     highlights: [
+      "Led development of the new portal from scratch and designed its frontend architecture.",
       "Delivered a customer support platform that reduced average call handling time by 60%.",
       "Added a Backend-for-Frontend layer over GraphQL to simplify data handling, and raised test coverage above 80% using Jest and SonarQube.",
       "Led onboarding for a team of 7 engineers with technical documentation and training sessions, reducing ramp-up time by 50%.",

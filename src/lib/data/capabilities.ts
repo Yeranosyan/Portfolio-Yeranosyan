@@ -3,8 +3,12 @@ export const capabilities = [
     index: "01",
     kicker: "Manual process",
     title: "Turning manual process into product",
-    body: "Quoting, approvals, and reporting workflows that still live in PDFs and spreadsheets get rebuilt as interactive applications. At Wasserstrom that meant replacing a 100-page PDF quoting workflow with a web application used by customers, account managers, and administrators.",
-    proof: { value: "100", unit: "pages", label: "PDF workflow replaced" },
+    body: "Quoting, approvals, and reporting workflows that still live in PDFs and spreadsheets get rebuilt as interactive web applications, with role-based access for customers, account managers, and administrators, and email and payments built into the flow.",
+    proof: {
+      value: "3",
+      unit: "roles",
+      label: "Customers, account managers, admins",
+    },
   },
   {
     index: "02",
